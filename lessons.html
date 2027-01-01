@@ -408,10 +408,10 @@ async function quickCheck(need){
     const ok=v===c.it;firstMeeting(c,ok);(ok?known:learn).push(c);
     bs.forEach((b,i)=>{b.disabled=true;if(texts[i]===c.it)b.classList.add('ok');else if(texts[i]===v)b.classList.add('bad')});
     play(c.it);
-    if(ok)setTimeout(()=>tapped('next'),900);
-    else{const fb=el('div','fb');fb.setAttribute('role','status');fb.append(el('b','','You’ll learn this one'));box.insertBefore(fb,row)}
+    const auto=ok?setTimeout(()=>tapped('next'),900):0;
+    if(!ok){const fb=el('div','fb');fb.setAttribute('role','status');fb.append(el('b','','You’ll learn this one'));box.insertBefore(fb,row)}
     row.replaceChildren(btn('pri','Continue',()=>tapped('next')));
-    const w=await nextTap();if(w==='__stop'||stopped)return null;
+    const w=await nextTap();clearTimeout(auto);if(w==='__stop'||stopped)return null;
   }
   return {learn,known};
 }
