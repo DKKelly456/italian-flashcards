@@ -23,8 +23,8 @@ const dueIds=(words,cards,now)=>{const d=dayOf(now);return cards.filter(c=>words
 function shuffle(a,rnd=Math.random){a=[...a];for(let k=a.length-1;k>0;k--){const j=Math.floor(rnd()*(k+1));[a[k],a[j]]=[a[j],a[k]]}return a}
 
 /* About 15 questions: new words are asked twice, due words once. A big backlog gets more of the room. */
-function plan(words,cards,now,rnd){
-  const due=dueIds(words,cards,now),fresh=cards.filter(c=>!words[c.id]);
+function plan(words,cards,now,rnd,fresh=cards.filter(c=>!words[c.id])){
+  const due=dueIds(words,cards,now);
   let nr=Math.min(due.length,due.length>BUSY?BUSY_REVIEWS:REVIEWS);
   const nn=Math.min(fresh.length,Math.floor((LESSON-nr)/2));
   nr=Math.min(due.length,LESSON-2*nn);
@@ -43,6 +43,9 @@ function grade(e,ok,first,now){
   return {s,due:today+DAYS[s],t:now};
 }
 
+/* A new word that was already known: skip the early steps, and check it again in a week. */
+const know=now=>({s:2,due:dayOf(now)+DAYS[2],t:now});
+
 /* Put a missed word back a few questions later. A copy waiting further on stays, for extra practice. */
 function requeue(queue,card,tries){
   if(tries>=MAX_TRIES)return queue;
@@ -51,6 +54,6 @@ function requeue(queue,card,tries){
   return q;
 }
 
-const api={DAYS,LESSON,MAX_TRIES,GAP,dayOf,merge,dueIds,shuffle,plan,grade,requeue};
+const api={DAYS,LESSON,MAX_TRIES,GAP,dayOf,merge,dueIds,shuffle,plan,grade,know,requeue};
 if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.SRS=api;
 })(typeof self!=='undefined'?self:this);

@@ -1,0 +1,139 @@
+3000|the bread|il pane||Compro *il pane* ogni mattina.|I buy bread every morning.
+3001|the water|l'acqua||Vorrei *dell'acqua*, per favore.|I would like some water, please.
+3002|the milk|il latte||*Il latte* è nel frigo.|The milk is in the fridge.
+3003|the cheese|il formaggio||Mi piace molto *il formaggio*.|I like cheese a lot.
+3004|the egg|l'uovo||Mangio *un uovo* a colazione.|I eat an egg for breakfast.
+3005|the apple|la mela||*La mela* è rossa.|The apple is red.
+3006|the chicken|il pollo||Stasera mangiamo *il pollo*.|Tonight we are eating chicken.
+3007|the fish|il pesce||*Il pesce* è molto fresco.|The fish is very fresh.
+3008|the meat|la carne||Lei non mangia *la carne*.|She doesn't eat meat.
+3009|the breakfast|la colazione||*La colazione* è alle otto.|Breakfast is at eight.
+3010|the lunch|il pranzo||Il *pranzo* è pronto!|Lunch is ready!
+3011|the dinner|la cena||Chi prepara *la cena*?|Who is making dinner?
+3012|the beer|la birra||Lui beve *una birra*.|He is drinking a beer.
+3013|the wine|il vino||Questo *vino* è buono.|This wine is good.
+3014|the sugar|lo zucchero||Il caffè è senza *zucchero*.|The coffee is without sugar.
+3015|the restaurant|il ristorante||*Il ristorante* è chiuso oggi.|The restaurant is closed today.
+3016|the waiter|il cameriere||*Il cameriere* porta il menù.|The waiter brings the menu.
+3017|the mother|la madre|la mamma|*Mia madre* è a casa.|My mother is at home.
+3018|the father|il padre|il papà|*Mio padre* lavora molto.|My father works a lot.
+3019|the brother|il fratello||Ho *un fratello* a Roma.|I have a brother in Rome.
+3020|the sister|la sorella||Mia *sorella* parla italiano.|My sister speaks Italian.
+3021|the son|il figlio||Loro hanno *un figlio*.|They have a son.
+3022|the daughter|la figlia||Sua *figlia* ha sei anni.|His daughter is six years old.
+3023|the husband|il marito||*Suo marito* è medico.|Her husband is a doctor.
+3024|the wife|la moglie||*Mia moglie* è inglese.|My wife is English.
+3025|the boy|il ragazzo||*Il ragazzo* legge un libro.|The boy is reading a book.
+3026|the girl|la ragazza||*La ragazza* beve il tè.|The girl is drinking tea.
+3027|the man|l'uomo||*L'uomo* ha un cane.|The man has a dog.
+3028|the woman|la donna||*La donna* compra i fiori.|The woman is buying flowers.
+3029|the friend|l'amico|l'amica|Marco è *un amico* di Anna.|Marco is a friend of Anna.
+3030|the house|la casa||*La casa* è molto grande.|The house is very big.
+3031|the kitchen|la cucina||Il gatto è in *cucina*.|The cat is in the kitchen.
+3032|the bathroom|il bagno||Dov'è *il bagno*?|Where is the bathroom?
+3033|the bedroom|la camera da letto|la camera|*La camera da letto* è piccola.|The bedroom is small.
+3034|the bed|il letto||Il bambino è a *letto*.|The child is in bed.
+3035|the table|il tavolo|la tavola|Il libro è sul *tavolo*.|The book is on the table.
+3036|the chair|la sedia||*La sedia* è rotta.|The chair is broken.
+3037|the window|la finestra||Puoi aprire *la finestra*?|Can you open the window?
+3038|the door|la porta||Chiudi *la porta*, per favore.|Close the door, please.
+3039|the key|la chiave||Non trovo *la chiave*.|I can't find the key.
+3040|the city|la città||Roma è *una città* antica.|Rome is an ancient city.
+3041|the street|la strada|la via|*La strada* è lunga.|The street is long.
+3042|the train|il treno||*Il treno* parte alle nove.|The train leaves at nine.
+3043|the car|la macchina|l'auto;l'automobile|La mia *macchina* è vecchia.|My car is old.
+3044|the bicycle|la bicicletta|la bici|Vado al lavoro in *bicicletta*.|I go to work by bicycle.
+3045|the airport|l'aeroporto||*L'aeroporto* è lontano.|The airport is far away.
+3046|the station|la stazione||Ci vediamo alla *stazione*.|See you at the station.
+3047|the ticket|il biglietto||Devo comprare *un biglietto*.|I have to buy a ticket.
+3048|the suitcase|la valigia||*La valigia* è pesante.|The suitcase is heavy.
+3049|the shop|il negozio||*Il negozio* apre alle dieci.|The shop opens at ten.
+3050|the money|i soldi|il denaro|Non ho *soldi*.|I have no money.
+3051|the shirt|la camicia||Porta *una camicia* bianca.|He is wearing a white shirt.
+3052|the shoe|la scarpa||Dove sono le mie *scarpe*?|Where are my shoes?
+3053|the dress|il vestito||Questo *vestito* è bello.|This dress is beautiful.
+3054|the hat|il cappello||Il nonno porta *un cappello*.|Grandfather is wearing a hat.
+3055|the school|la scuola||I bambini vanno a *scuola*.|The children go to school.
+3056|the book|il libro||Leggo *un libro* interessante.|I am reading an interesting book.
+3057|the pen|la penna||Hai *una penna*?|Do you have a pen?
+3058|the newspaper|il giornale||Mio padre legge *il giornale*.|My father reads the newspaper.
+3059|the dog|il cane||*Il cane* dorme sul letto.|The dog sleeps on the bed.
+3060|the cat|il gatto||*Il gatto* beve il latte.|The cat drinks the milk.
+3061|the bird|l'uccello||*L'uccello* canta la mattina.|The bird sings in the morning.
+3062|the day|il giorno||Lavoro ogni *giorno*.|I work every day.
+3063|the week|la settimana||Parto la prossima *settimana*.|I am leaving next week.
+3064|the month|il mese||Resto qui *un mese*.|I am staying here a month.
+3065|the year|l'anno||Studio italiano da *un anno*.|I have been studying Italian for a year.
+3066|the morning|la mattina|il mattino|*La mattina* bevo il caffè.|In the morning I drink coffee.
+3067|the evening|la sera||*La sera* guardiamo un film.|In the evening we watch a film.
+3068|the night|la notte||Di *notte* fa freddo.|At night it is cold.
+3069|today|oggi||*Oggi* non lavoro.|Today I am not working.
+3070|yesterday|ieri||*Ieri* ero stanco.|Yesterday I was tired.
+3071|tomorrow|domani||*Domani* andiamo al mare.|Tomorrow we are going to the sea.
+3072|now|adesso|ora|*Adesso* devo andare.|Now I have to go.
+3073|always|sempre||Lei arriva *sempre* presto.|She always arrives early.
+3074|never|mai|non mai|Non bevo *mai* il vino.|I never drink wine.
+3075|often|spesso||Mangiamo *spesso* la pasta.|We often eat pasta.
+3076|here|qui|qua|Abito *qui* da tre anni.|I have lived here for three years.
+3077|there|lì|là|Il museo è *lì*.|The museum is there.
+3078|to eat|mangiare||Vuoi *mangiare* qualcosa?|Do you want to eat something?
+3079|to drink|bere||Cosa vuoi *bere*?|What do you want to drink?
+3080|to sleep|dormire||Il bambino deve *dormire*.|The child has to sleep.
+3081|to read|leggere||Mi piace *leggere* a letto.|I like to read in bed.
+3082|to write|scrivere||Devo *scrivere* una lettera.|I have to write a letter.
+3083|to speak|parlare||Voglio *parlare* bene italiano.|I want to speak Italian well.
+3084|to listen|ascoltare||Mi piace *ascoltare* la musica.|I like to listen to music.
+3085|to see|vedere||Vorrei *vedere* il mare.|I would like to see the sea.
+3086|to go|andare||Devo *andare* a casa.|I have to go home.
+3087|to come|venire||Vuoi *venire* con noi?|Do you want to come with us?
+3088|to do, to make|fare||Cosa vuoi *fare* oggi?|What do you want to do today?
+3089|to buy|comprare||Devo *comprare* il latte.|I have to buy milk.
+3090|to pay|pagare||Posso *pagare* con la carta?|Can I pay by card?
+3091|to open|aprire||Puoi *aprire* la porta?|Can you open the door?
+3092|to close|chiudere||Puoi *chiudere* la finestra?|Can you close the window?
+3093|to live (in a place)|abitare|vivere|Mi piace *abitare* in città.|I like living in the city.
+3094|to work|lavorare||Non voglio *lavorare* oggi.|I don't want to work today.
+3095|to play (a game)|giocare||I bambini vogliono *giocare*.|The children want to play.
+3096|to wait|aspettare||Puoi *aspettare* un minuto?|Can you wait a minute?
+3097|to want|volere||*Voglio* un caffè.|I want a coffee.
+3098|to have to, must|dovere||*Devo* studiare stasera.|I have to study tonight.
+3099|to know (a fact)|sapere||Non *so* la risposta.|I don't know the answer.
+3100|to understand|capire||Non *capisco* la domanda.|I don't understand the question.
+3101|big|grande||Abbiamo un *grande* giardino.|We have a big garden.
+3102|small|piccolo||Il mio cane è *piccolo*.|My dog is small.
+3103|new|nuovo||Ho un telefono *nuovo*.|I have a new phone.
+3104|old|vecchio||Questo libro è *vecchio*.|This book is old.
+3105|beautiful|bello||Il giardino è *bello*.|The garden is beautiful.
+3106|good|buono||Questo caffè è *buono*.|This coffee is good.
+3107|bad|cattivo||Il vino ha un *cattivo* odore.|The wine has a bad smell.
+3108|hot|caldo||Il tè è molto *caldo*.|The tea is very hot.
+3109|cold|freddo||Il caffè è *freddo*.|The coffee is cold.
+3110|open|aperto||Il museo è *aperto* oggi.|The museum is open today.
+3111|closed|chiuso||La banca è *chiusa*.|The bank is closed.
+3112|tired|stanco||Sono molto *stanco* stasera.|I am very tired tonight.
+3113|happy|felice|contento|Lei è *felice* oggi.|She is happy today.
+3114|to be hungry|avere fame||*Ho fame*, mangiamo!|I am hungry, let's eat!
+3115|to be thirsty|avere sete||Il cane *ha sete*.|The dog is thirsty.
+3116|red|rosso||Mi piace la macchina *rossa*.|I like the red car.
+3117|green|verde||La porta è *verde*.|The door is green.
+3118|black|nero||Il gatto *nero* è mio.|The black cat is mine.
+3119|white|bianco||Il vestito è *bianco*.|The dress is white.
+3120|blue|blu|azzurro|La camicia *blu* è nuova.|The blue shirt is new.
+3121|with|con||Vieni *con* me?|Are you coming with me?
+3122|without|senza||Bevo il tè *senza* latte.|I drink tea without milk.
+3123|under|sotto||Il gatto è *sotto* il tavolo.|The cat is under the table.
+3124|near|vicino a||Abito *vicino alla* stazione.|I live near the station.
+3125|far|lontano||Il mare non è *lontano*.|The sea is not far.
+3126|before|prima di|prima|Mi lavo le mani *prima di* mangiare.|I wash my hands before eating.
+3127|after|dopo||Andiamo al bar *dopo* cena.|We are going to the bar after dinner.
+3128|because|perché||Resto a casa *perché* piove.|I am staying home because it is raining.
+3129|who|chi||*Chi* è quella donna?|Who is that woman?
+3130|when|quando||*Quando* arriva il treno?|When does the train arrive?
+3131|how much|quanto||*Quanto* costa la giacca?|How much does the jacket cost?
+3132|the weather|il tempo||Com'è *il tempo* oggi?|What is the weather like today?
+3133|the sun|il sole||Oggi c'è *il sole*.|Today there is sun.
+3134|the rain|la pioggia||Non mi piace *la pioggia*.|I don't like the rain.
+3135|the sea|il mare||*Il mare* è calmo.|The sea is calm.
+3136|the head|la testa||Ho mal di *testa*.|I have a headache.
+3137|the hand|la mano||Dammi *la mano*.|Give me your hand.
+3138|the doctor|il medico|il dottore;la dottoressa|Devo chiamare *il medico*.|I have to call the doctor.

@@ -1,0 +1,166 @@
+4000|the insect|l'insetto||C'è *un insetto* nel bicchiere.|There is an insect in the glass.
+4001|the rabbit|il coniglio||*Il coniglio* mangia una carota.|The rabbit is eating a carrot.
+4002|a lot of, loads of|un sacco di|molto;molti|Ho *un sacco di* lavoro.|I have a lot of work.
+4003|nervous|nervoso||Sono *nervoso* prima degli esami.|I am nervous before exams.
+4004|about, around|circa||Il film dura *circa* due ore.|The film lasts about two hours.
+4005|the horse|il cavallo||Mia figlia ama i *cavalli*.|My daughter loves horses.
+4006|the sheep|la pecora||Le *pecore* sono sulla collina.|The sheep are on the hill.
+4007|the cow|la mucca||*La mucca* ci dà il latte.|The cow gives us milk.
+4008|the mouse|il topo||Il gatto cerca *il topo*.|The cat is looking for the mouse.
+4009|the butterfly|la farfalla||*La farfalla* è sul fiore.|The butterfly is on the flower.
+4010|the tree|l'albero||C'è *un albero* davanti alla casa.|There is a tree in front of the house.
+4011|the flower|il fiore||Mi ha regalato *un fiore*.|He gave me a flower.
+4012|the grass|l'erba||Il cane dorme sull'*erba*.|The dog is sleeping on the grass.
+4013|the wood, the forest|il bosco|la foresta|Camminiamo spesso nel *bosco*.|We often walk in the wood.
+4014|the lake|il lago||*Il lago* è molto profondo.|The lake is very deep.
+4015|the river|il fiume||*Il fiume* attraversa la città.|The river crosses the city.
+4016|the mountain|la montagna||D'inverno andiamo in *montagna*.|In winter we go to the mountains.
+4017|the island|l'isola||La Sicilia è *un'isola*.|Sicily is an island.
+4018|the beach|la spiaggia||*La spiaggia* è piena di gente.|The beach is full of people.
+4019|the countryside|la campagna||I miei nonni vivono in *campagna*.|My grandparents live in the countryside.
+4020|the sky|il cielo||Stasera *il cielo* è chiaro.|Tonight the sky is clear.
+4021|the star|la stella||Vedo *una stella* nel cielo.|I see a star in the sky.
+4022|the moon|la luna||*La luna* è piena stasera.|The moon is full tonight.
+4023|the snow|la neve||I bambini giocano nella *neve*.|The children are playing in the snow.
+4024|the wind|il vento||C'è molto *vento* oggi.|There is a lot of wind today.
+4025|the cloud|la nuvola||C'è solo *una nuvola*.|There is only one cloud.
+4026|the storm|il temporale|la tempesta|Ieri sera c'è stato *un temporale*.|Last night there was a storm.
+4027|the umbrella|l'ombrello||Ho dimenticato *l'ombrello*.|I forgot the umbrella.
+4028|the fork|la forchetta||Manca *una forchetta*.|A fork is missing.
+4029|the knife|il coltello||Questo *coltello* non taglia.|This knife doesn't cut.
+4030|the spoon|il cucchiaio||Mi passi *un cucchiaio*?|Will you pass me a spoon?
+4031|the plate|il piatto||Il *piatto* è ancora sporco.|The plate is still dirty.
+4032|the glass|il bicchiere||*Il bicchiere* è vuoto.|The glass is empty.
+4033|the bottle|la bottiglia||Apro *una bottiglia* di vino.|I am opening a bottle of wine.
+4034|the salt|il sale||Manca *il sale* nella pasta.|The pasta needs salt.
+4035|the butter|il burro||Metto *il burro* sul pane.|I put butter on the bread.
+4036|the oil (cooking)|l'olio||Aggiungi un po' d'*olio*.|Add a little oil.
+4037|the garlic|l'aglio||Non mi piace *l'aglio*.|I don't like garlic.
+4038|the onion|la cipolla||Devo tagliare *la cipolla*.|I have to cut the onion.
+4039|the potato|la patata||Le *patate* sono nel forno.|The potatoes are in the oven.
+4040|the strawberry|la fragola||Compriamo le *fragole* al mercato.|We buy strawberries at the market.
+4041|the lemon|il limone||Vorrei il tè con *il limone*.|I would like tea with lemon.
+4042|the vegetables|la verdura|le verdure|Dovresti mangiare più *verdura*.|You should eat more vegetables.
+4043|the ice cream|il gelato||Andiamo a prendere *un gelato*?|Shall we go and get an ice cream?
+4044|the cake|la torta||Mia nonna ha fatto *una torta*.|My grandmother made a cake.
+4045|the bill|il conto||*Il conto*, per favore.|The bill, please.
+4046|the tip|la mancia||Lascio *la mancia* al cameriere.|I am leaving the waiter a tip.
+4047|the oven|il forno||La pizza è nel *forno*.|The pizza is in the oven.
+4048|the fridge|il frigorifero|il frigo|*Il frigorifero* è quasi vuoto.|The fridge is almost empty.
+4049|the washing machine|la lavatrice||*La lavatrice* non funziona.|The washing machine isn't working.
+4050|the sofa|il divano||Il gatto dorme sul *divano*.|The cat is sleeping on the sofa.
+4051|the lamp|la lampada||Accendi *la lampada*, è buio.|Turn on the lamp, it is dark.
+4052|the mirror|lo specchio||Si guarda allo *specchio*.|She looks at herself in the mirror.
+4053|the wall|il muro|la parete|Il quadro è sul *muro*.|The painting is on the wall.
+4054|the roof|il tetto||Il gatto è sul *tetto*.|The cat is on the roof.
+4055|the stairs|le scale||Ho paura di cadere dalle *scale*.|I am afraid of falling down the stairs.
+4056|the lift|l'ascensore||*L'ascensore* è fuori servizio.|The lift is out of order.
+4057|the towel|l'asciugamano||Mi serve *un asciugamano* pulito.|I need a clean towel.
+4058|the soap|il sapone||Non c'è *sapone* in bagno.|There is no soap in the bathroom.
+4059|the toothbrush|lo spazzolino|lo spazzolino da denti|Ho dimenticato *lo spazzolino*.|I forgot my toothbrush.
+4060|the blanket|la coperta||Ho freddo, mi dai *una coperta*?|I am cold, will you give me a blanket?
+4061|the pillow|il cuscino||*Il cuscino* è troppo duro.|The pillow is too hard.
+4062|the neighbour|il vicino|la vicina;il vicino di casa|*Il* nostro *vicino* è gentile.|Our neighbour is kind.
+4063|the cousin|il cugino|la cugina|Mio *cugino* vive in Canada.|My cousin lives in Canada.
+4064|the uncle|lo zio||Mio *zio* ha una barca.|My uncle has a boat.
+4065|the aunt|la zia||Mia *zia* fa la maestra.|My aunt is a teacher.
+4066|the grandson, the nephew|il nipote|la nipote|*Suo nipote* ha due anni.|His grandson is two years old.
+4067|the wedding|il matrimonio||*Il matrimonio* è a giugno.|The wedding is in June.
+4068|the birthday|il compleanno||Oggi è *il* mio *compleanno*.|Today is my birthday.
+4069|the present, the gift|il regalo||Ho comprato *un regalo* per te.|I bought a present for you.
+4070|the party|la festa||Sabato facciamo *una festa*.|On Saturday we are having a party.
+4071|the jacket|la giacca||Metti *la giacca*, fa freddo.|Put on your jacket, it is cold.
+4072|the coat|il cappotto||Questo *cappotto* è caldo.|This coat is warm.
+4073|the skirt|la gonna||*La gonna* è troppo corta.|The skirt is too short.
+4074|the trousers|i pantaloni||Questi *pantaloni* sono lunghi.|These trousers are long.
+4075|the sock|il calzino|la calza|Ho perso *un calzino*.|I lost a sock.
+4076|the glove|il guanto||Dove sono i miei *guanti*?|Where are my gloves?
+4077|the scarf|la sciarpa||Mia nonna ha fatto questa *sciarpa*.|My grandmother made this scarf.
+4078|the glasses|gli occhiali||Non vedo senza *occhiali*.|I can't see without glasses.
+4079|the watch|l'orologio||*L'orologio* è di mio nonno.|The watch is my grandfather's.
+4080|the wallet|il portafoglio||Ho lasciato *il portafoglio* a casa.|I left my wallet at home.
+4081|the hair|i capelli||Lei ha *i capelli* lunghi.|She has long hair.
+4082|the eye|l'occhio||Il gatto ha gli *occhi* verdi.|The cat has green eyes.
+4083|the ear|l'orecchio||Mi fa male *l'orecchio*.|My ear hurts.
+4084|the nose|il naso||Il bambino ha *il naso* rosso.|The child has a red nose.
+4085|the mouth|la bocca||Apri *la bocca*.|Open your mouth.
+4086|the tooth|il dente||Mi fa male *un dente*.|My tooth hurts.
+4087|the arm|il braccio||Si è rotto *il braccio*.|He broke his arm.
+4088|the leg|la gamba||Ho male alla *gamba*.|My leg hurts.
+4089|the foot|il piede||Vado al lavoro a *piedi*.|I go to work on foot.
+4090|the back (body)|la schiena||Mi fa male *la schiena*.|My back hurts.
+4091|the heart|il cuore||Mio nonno è malato di *cuore*.|My grandfather has heart disease.
+4092|the fever|la febbre||Il bambino ha *la febbre*.|The child has a fever.
+4093|the cold (illness)|il raffreddore||Ho preso *il raffreddore*.|I caught a cold.
+4094|sick, ill|malato||Luca è *malato* e resta a casa.|Luca is ill and is staying at home.
+4095|the hospital|l'ospedale||Mia zia lavora in *ospedale*.|My aunt works in a hospital.
+4096|the chemist's, the pharmacy|la farmacia||C'è *una farmacia* qui vicino?|Is there a pharmacy near here?
+4097|the nurse|l'infermiere|l'infermiera|*L'infermiere* è molto gentile.|The nurse is very kind.
+4098|the police|la polizia||Dobbiamo chiamare *la polizia*.|We have to call the police.
+4099|the fireman|il pompiere|il vigile del fuoco|Da grande voglio fare *il pompiere*.|When I grow up I want to be a fireman.
+4100|the cook|il cuoco|la cuoca|*Il cuoco* prepara il pesce.|The cook is preparing the fish.
+4101|the farmer|il contadino|l'agricoltore|*Il contadino* si alza presto.|The farmer gets up early.
+4102|the writer|lo scrittore|la scrittrice|È *uno scrittore* famoso.|He is a famous writer.
+4103|the office|l'ufficio||Oggi non vado in *ufficio*.|Today I am not going to the office.
+4104|the meeting|la riunione||*La riunione* comincia alle dieci.|The meeting starts at ten.
+4105|the colleague|il collega|la collega|Pranzo con *un collega*.|I am having lunch with a colleague.
+4106|the boss|il capo||*Il* mio *capo* è in vacanza.|My boss is on holiday.
+4107|the holiday|la vacanza|le vacanze|Quest'anno faccio *una vacanza* al mare.|This year I am having a holiday by the sea.
+4108|the trip, the journey|il viaggio||*Il viaggio* è stato lungo.|The journey was long.
+4109|the passport|il passaporto||Non trovo *il passaporto*.|I can't find my passport.
+4110|the map|la mappa|la cartina;la carta|Abbiamo bisogno di *una mappa*.|We need a map.
+4111|the flight|il volo||*Il volo* è in ritardo.|The flight is late.
+4112|the bridge|il ponte||Il bar è dopo *il ponte*.|The bar is after the bridge.
+4113|the square|la piazza||Ci vediamo in *piazza* alle sei.|See you in the square at six.
+4114|the traffic light|il semaforo||*Il semaforo* è rosso.|The traffic light is red.
+4115|the corner|l'angolo||La banca è all'*angolo*.|The bank is on the corner.
+4116|the church|la chiesa||Questa *chiesa* è molto antica.|This church is very old.
+4117|the library|la biblioteca||Studio in *biblioteca*.|I study in the library.
+4118|the supermarket|il supermercato||*Il supermercato* chiude alle nove.|The supermarket closes at nine.
+4119|the post office|l'ufficio postale|la posta|*L'ufficio postale* è in centro.|The post office is in the centre.
+4120|the town centre|il centro||Abitiamo in *centro*.|We live in the town centre.
+4121|to get up|alzarsi||Devo *alzarmi* alle sei.|I have to get up at six.
+4122|to wake up|svegliarsi||Non mi piace *svegliarmi* presto.|I don't like waking up early.
+4123|to fall asleep|addormentarsi||Non riesco ad *addormentarmi*.|I can't fall asleep.
+4124|to get dressed|vestirsi||I bambini devono *vestirsi*.|The children have to get dressed.
+4125|to have fun|divertirsi||Alla festa *ci siamo divertiti*.|At the party we had fun.
+4126|to remember|ricordare|ricordarsi|Non *ricordo* il suo nome.|I don't remember his name.
+4127|to forget|dimenticare|dimenticarsi|Non *dimenticare* le chiavi!|Don't forget the keys!
+4128|to think|pensare||*Penso* spesso al mio futuro.|I often think about my future.
+4129|to believe|credere||Non *credo* a questa storia.|I don't believe this story.
+4130|to ask|chiedere|domandare|Posso *chiedere* una cosa?|Can I ask something?
+4131|to answer|rispondere||Devi *rispondere* alla domanda.|You have to answer the question.
+4132|to help|aiutare||Mi puoi *aiutare*?|Can you help me?
+4133|to look for|cercare||*Cerco* un regalo per mia madre.|I am looking for a present for my mother.
+4134|to find|trovare||Non riesco a *trovare* gli occhiali.|I can't find my glasses.
+4135|to send|mandare|inviare|Ti *mando* una foto.|I am sending you a photo.
+4136|to receive|ricevere||*Ho ricevuto* la tua lettera.|I received your letter.
+4137|to bring|portare||Puoi *portare* il vino?|Can you bring the wine?
+4138|to use|usare|utilizzare|Posso *usare* il tuo telefono?|Can I use your phone?
+4139|to learn|imparare||Voglio *imparare* a nuotare.|I want to learn to swim.
+4140|to teach|insegnare||Mia madre *insegna* inglese.|My mother teaches English.
+4141|to swim|nuotare||Sai *nuotare*?|Can you swim?
+4142|to walk|camminare||Mi piace *camminare* in montagna.|I like to walk in the mountains.
+4143|to drive|guidare||Non so *guidare*.|I can't drive.
+4144|to travel|viaggiare||Amo *viaggiare* in treno.|I love travelling by train.
+4145|to cook|cucinare||Stasera *cucino* io.|Tonight I am cooking.
+4146|to wash|lavare||Devo *lavare* i piatti.|I have to wash the dishes.
+4147|to clean|pulire||Il sabato *puliamo* la casa.|On Saturdays we clean the house.
+4148|to cut|tagliare||Puoi *tagliare* il pane?|Can you cut the bread?
+4149|to turn on|accendere||Puoi *accendere* la luce?|Can you turn on the light?
+4150|to turn off|spegnere||*Spegni* il telefono, per favore.|Turn off the phone, please.
+4151|to choose|scegliere||Non so quale *scegliere*.|I don't know which to choose.
+4152|to change|cambiare||Vorrei *cambiare* lavoro.|I would like to change jobs.
+4153|to begin, to start|cominciare|iniziare|Il film *comincia* alle nove.|The film starts at nine.
+4154|to finish|finire||Devo *finire* i compiti.|I have to finish my homework.
+4155|to arrive|arrivare||A che ora *arriva* l'autobus?|What time does the bus arrive?
+4156|to leave, to depart|partire||Dobbiamo *partire* subito.|We have to leave at once.
+4157|to return, to go back|tornare|ritornare|Voglio *tornare* in Italia.|I want to return to Italy.
+4158|to fall|cadere||Attento a non *cadere*!|Be careful not to fall!
+4159|to laugh|ridere||Questo film fa *ridere* tutti.|This film makes everyone laugh.
+4160|to cry|piangere||Perché *piange* il bambino?|Why is the child crying?
+4161|to need|avere bisogno di||*Ho bisogno di* dormire.|I need to sleep.
+4162|to be afraid|avere paura||Mio figlio *ha paura* del buio.|My son is afraid of the dark.
+4163|to be right|avere ragione||Mia moglie *ha* sempre *ragione*.|My wife is always right.
+4164|to be wrong|avere torto|sbagliarsi|Questa volta *hai torto*.|This time you are wrong.
+4165|to be sleepy|avere sonno||*Ho sonno*, vado a letto.|I am sleepy, I am going to bed.

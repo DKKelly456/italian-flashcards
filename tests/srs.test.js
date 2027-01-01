@@ -41,3 +41,9 @@ test('missed words come up before other due words',()=>{
   const w={1:{s:1,due:T-9,t:0},2:{s:1,due:T-3,t:0},3:{s:0,due:T,t:0}};
   A.deepEqual(S.dueIds(w,cards,now).map(c=>c.id),[3,1,2]);
 });
+test('a new word already known comes back in a week, then moves on',()=>{
+  const e=S.know(now);A.equal(e.due,T+7);A.equal(S.grade(e,true,true,now+7*day).due,T+7+14);A.equal(S.grade(e,false,true,now).due,T+1);
+});
+test('a lesson can be given its own choice of new words',()=>{
+  A.deepEqual(S.plan({},cards,now,Math.random,[cards[90],cards[5]]).map(c=>c.id),[90,5,90,5]);
+});

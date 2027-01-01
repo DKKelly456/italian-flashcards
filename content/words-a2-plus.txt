@@ -1,0 +1,123 @@
+5000|easy|facile||Questo gioco è *facile*.|This game is easy.
+5001|difficult|difficile||La grammatica è *difficile*.|The grammar is difficult.
+5002|strong|forte||Il caffè italiano è *forte*.|Italian coffee is strong.
+5003|heavy|pesante||Questa borsa è *pesante*.|This bag is heavy.
+5004|light (not heavy)|leggero||Vorrei qualcosa di *leggero*.|I would like something light.
+5005|clean|pulito||Le lenzuola sono *pulite*.|The sheets are clean.
+5006|dirty|sporco||La tua camicia è *sporca*.|Your shirt is dirty.
+5007|full|pieno||L'autobus è *pieno*.|The bus is full.
+5008|empty|vuoto||La scatola è *vuota*.|The box is empty.
+5009|fast|veloce||Questo treno è *veloce*.|This train is fast.
+5010|slow|lento||Il mio computer è *lento*.|My computer is slow.
+5011|sweet|dolce||Questo vino è *dolce*.|This wine is sweet.
+5012|bitter|amaro||Il cioccolato nero è *amaro*.|Dark chocolate is bitter.
+5013|noisy|rumoroso||Questa strada è *rumorosa*.|This street is noisy.
+5014|quiet, calm|tranquillo||Cerco un albergo *tranquillo*.|I am looking for a quiet hotel.
+5015|dangerous|pericoloso||È *pericoloso* nuotare qui.|It is dangerous to swim here.
+5016|safe, sure|sicuro||Sei *sicuro* di venire?|Are you sure you are coming?
+5017|useful|utile||Questa app è molto *utile*.|This app is very useful.
+5018|free (no cost)|gratis|gratuito|L'entrata è *gratis* la domenica.|Entry is free on Sundays.
+5019|free (available)|libero||Questo posto è *libero*?|Is this seat free?
+5020|busy|occupato|impegnato|La linea è *occupata*.|The line is busy.
+5021|angry|arrabbiato||Perché sei *arrabbiato* con me?|Why are you angry with me?
+5022|worried|preoccupato||Sono *preoccupato* per l'esame.|I am worried about the exam.
+5023|bored|annoiato||Gli studenti sembrano *annoiati*.|The students look bored.
+5024|sad|triste||È una canzone molto *triste*.|It is a very sad song.
+5025|kind|gentile||La signora è stata *gentile*.|The lady was kind.
+5026|shy|timido||Mio fratello è *timido*.|My brother is shy.
+5027|lazy|pigro||Il mio gatto è *pigro*.|My cat is lazy.
+5028|funny|divertente|buffo|È un libro *divertente*.|It is a funny book.
+5029|boring|noioso||La lezione era *noiosa*.|The lesson was boring.
+5030|famous|famoso||È una piazza *famosa*.|It is a famous square.
+5031|married|sposato||Mia cugina è *sposata*.|My cousin is married.
+5032|expensive|caro|costoso|Questo ristorante è troppo *caro*.|This restaurant is too expensive.
+5033|cheap|economico|a buon mercato|Cerco un albergo *economico*.|I am looking for a cheap hotel.
+5034|deep|profondo||Qui l'acqua è *profonda*.|Here the water is deep.
+5035|strange|strano||Ho sentito un rumore *strano*.|I heard a strange noise.
+5036|different|diverso|differente|Le due sorelle sono *diverse*.|The two sisters are different.
+5037|the same|stesso|lo stesso;uguale|Abbiamo la *stessa* età.|We are the same age.
+5038|already|già||Ho *già* mangiato.|I have already eaten.
+5039|still, yet|ancora||Sei *ancora* a casa?|Are you still at home?
+5040|almost|quasi||Siamo *quasi* arrivati.|We have almost arrived.
+5041|immediately|subito|immediatamente|Torno *subito*.|I am coming back immediately.
+5042|together|insieme||Ceniamo *insieme* stasera?|Shall we have dinner together tonight?
+5043|outside|fuori||I bambini giocano *fuori*.|The children are playing outside.
+5044|inside|dentro||Le chiavi sono *dentro* la borsa.|The keys are inside the bag.
+5045|behind|dietro||Il cane è *dietro* la porta.|The dog is behind the door.
+5046|in front of|davanti a|davanti|Ti aspetto *davanti al* cinema.|I will wait for you in front of the cinema.
+5047|between|tra|fra|Il bar è *tra* la banca e la chiesa.|The bar is between the bank and the church.
+5048|against|contro||Giochiamo *contro* una squadra forte.|We are playing against a strong team.
+5049|towards|verso||Camminiamo *verso* il mare.|We are walking towards the sea.
+5050|during|durante||Non parlare *durante* il film.|Don't talk during the film.
+5051|until|fino a||Lavoro *fino alle* sei.|I work until six.
+5052|instead|invece||Io resto, lei *invece* parte.|I am staying, she instead is leaving.
+5053|maybe, perhaps|forse||*Forse* domani piove.|Maybe it will rain tomorrow.
+5054|usually|di solito|normalmente|*Di solito* pranzo a casa.|Usually I have lunch at home.
+5055|sometimes|a volte|qualche volta;ogni tanto|*A volte* lavoro di notte.|Sometimes I work at night.
+5056|early (not late)|presto||Domani devo uscire *presto*.|Tomorrow I have to go out early.
+5057|late|tardi||È *tardi*, andiamo a casa.|It is late, let's go home.
+5058|enough|abbastanza||Non ho *abbastanza* tempo.|I don't have enough time.
+5059|too much|troppo||Hai bevuto *troppo* caffè.|You drank too much coffee.
+5060|something|qualcosa||Vuoi bere *qualcosa*?|Do you want to drink something?
+5061|nothing|niente|nulla|Non c'è *niente* nel frigo.|There is nothing in the fridge.
+5062|someone|qualcuno||*Qualcuno* bussa alla porta.|Someone is knocking at the door.
+5063|nobody|nessuno||*Nessuno* vuole venire.|Nobody wants to come.
+5064|everyone|tutti||*Tutti* conoscono questa canzone.|Everyone knows this song.
+5065|if|se||*Se* piove, resto a casa.|If it rains, I am staying home.
+5066|while|mentre||Canto *mentre* cucino.|I sing while I cook.
+5067|but, however|però|ma|È bello, *però* è caro.|It is nice, but it is expensive.
+5068|so, therefore|quindi|perciò|Sono malato, *quindi* resto a letto.|I am ill, so I am staying in bed.
+5069|the thing|la cosa||Devo dirti *una cosa*.|I have to tell you a thing.
+5070|the place, the seat|il posto||C'è *un posto* libero?|Is there a free seat?
+5071|the world|il mondo||Vorrei girare *il mondo*.|I would like to travel the world.
+5072|the people|la gente|le persone|C'è troppa *gente* qui.|There are too many people here.
+5073|the life|la vita||*La vita* in campagna è tranquilla.|Life in the countryside is quiet.
+5074|the truth|la verità||Dimmi *la verità*.|Tell me the truth.
+5075|the lie|la bugia||Non dire *una bugia*.|Don't tell a lie.
+5076|the dream|il sogno||Ho fatto *un sogno* strano.|I had a strange dream.
+5077|the fear|la paura||Trema di *paura*.|He is shaking with fear.
+5078|the war|la guerra||Mio nonno parla della *guerra*.|My grandfather talks about the war.
+5079|the peace|la pace||Tutti vogliono *la pace*.|Everyone wants peace.
+5080|the law|la legge||*La legge* è uguale per tutti.|The law is the same for everyone.
+5081|the thief|il ladro||*Il ladro* è scappato.|The thief escaped.
+5082|the fire|il fuoco|l'incendio|Il cane dorme vicino al *fuoco*.|The dog is sleeping near the fire.
+5083|the smoke|il fumo||C'è *fumo* in cucina.|There is smoke in the kitchen.
+5084|the noise|il rumore||Cos'è questo *rumore*?|What is this noise?
+5085|the smell|l'odore||Sento *un* buon *odore*.|I smell a good smell.
+5086|the taste|il gusto|il sapore|Mi piace *il gusto* del limone.|I like the taste of lemon.
+5087|the colour|il colore||Di che *colore* è la tua auto?|What colour is your car?
+5088|the size (clothes)|la taglia||Che *taglia* porti?|What size do you wear?
+5089|the price|il prezzo||*Il prezzo* è troppo alto.|The price is too high.
+5090|the change (money)|il resto||Ecco *il resto*, signora.|Here is the change, madam.
+5091|the bank|la banca||*La banca* apre alle otto.|The bank opens at eight.
+5092|the flat|l'appartamento||Cerco *un appartamento* in centro.|I am looking for a flat in the centre.
+5093|the furniture|i mobili||*I mobili* arrivano domani.|The furniture is arriving tomorrow.
+5094|the rubbish|la spazzatura|l'immondizia;i rifiuti|Porti fuori *la spazzatura*?|Will you take out the rubbish?
+5095|the box|la scatola||Cosa c'è nella *scatola*?|What is in the box?
+5096|the letter|la lettera||È arrivata *una lettera* per te.|A letter has arrived for you.
+5097|the word|la parola||Non conosco questa *parola*.|I don't know this word.
+5098|the language|la lingua||Quante *lingue* parli?|How many languages do you speak?
+5099|the exam|l'esame||Domani ho *un esame*.|Tomorrow I have an exam.
+5100|the homework|i compiti||Hai fatto *i compiti*?|Have you done your homework?
+5101|the mark (school)|il voto||Ho preso *un* bel *voto*.|I got a good mark.
+5102|the university|l'università||Mio figlio va all'*università*.|My son goes to university.
+5103|the game, the match|la partita||Stasera guardiamo *la partita*.|Tonight we are watching the match.
+5104|the team|la squadra||*La* nostra *squadra* ha perso.|Our team lost.
+5105|the swimming pool|la piscina||L'albergo ha *una piscina*.|The hotel has a swimming pool.
+5106|the painting|il quadro||Questo *quadro* è famoso.|This painting is famous.
+5107|the song|la canzone||Conosci questa *canzone*?|Do you know this song?
+5108|the actor|l'attore|l'attrice|È *un attore* molto bravo.|He is a very good actor.
+5109|the show|lo spettacolo||*Lo spettacolo* comincia tardi.|The show starts late.
+5110|to sell|vendere||Voglio *vendere* la macchina.|I want to sell the car.
+5111|to stay, to remain|restare|rimanere;stare|Vorrei *restare* ancora un giorno.|I would like to stay one more day.
+5112|to meet|incontrare|conoscere|*Ho incontrato* Anna in centro.|I met Anna in the centre.
+5113|to invite|invitare||Voglio *invitare* i miei colleghi.|I want to invite my colleagues.
+5114|to rest|riposarsi|riposare|Ho bisogno di *riposarmi*.|I need to rest.
+5115|to feel|sentirsi||Oggi *mi sento* bene.|Today I feel well.
+5116|to explain|spiegare||Mi puoi *spiegare* la regola?|Can you explain the rule to me?
+5117|to decide|decidere||Devi *decidere* tu.|You have to decide.
+5118|to try (taste, try on)|provare||Posso *provare* questa giacca?|Can I try this jacket?
+5119|to throw away|buttare|buttare via;gettare|Non *buttare* questi libri!|Don't throw away these books!
+5120|to touch|toccare||Non *toccare*, è caldo!|Don't touch, it is hot!
+5121|to rain|piovere||Comincia a *piovere*.|It is starting to rain.
+5122|to snow|nevicare||In montagna sta per *nevicare*.|In the mountains it is about to snow.
