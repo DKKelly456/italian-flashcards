@@ -1,0 +1,77 @@
+= coniglio | Il coniglio scomparso | The missing rabbit | 🐇 | il coniglio; il vicino; la scatola; cercare; vuoto
+- | È domenica mattina. Nina cerca il suo coniglio. | It is Sunday morning. Nina is looking for her rabbit.
+Nina | Leo! Hai visto il mio coniglio? | Leo! Have you seen my rabbit?
+Leo | No. Non è nella sua scatola? | No. Isn't he in his box?
+W | vuota | empty
+Nina | No, la [scatola] è [vuota] e la [porta] era [aperta]! | No, the box is empty and the door was open!
+Leo | Forse è in giardino. Gli piace l'erba. | Maybe he is in the garden. He likes the grass.
+- | I due amici cercano dietro gli alberi e sotto le sedie. | The two friends look behind the trees and under the chairs.
+Nina | Niente! Sono molto preoccupata. | Nothing! I am very worried.
+C | tre carote; tre cappotti; tre biciclette
+Leo | Guarda! Il vicino ha comprato _. | Look! The neighbour has bought three carrots.
+Nina | E allora? Forse fa una torta di carote. | So what? Maybe he is making a carrot cake.
+Leo | Nina, il signor Gino odia le carote. | Nina, Mr Gino hates carrots.
+- | Nina bussa alla porta del vicino. | Nina knocks on the neighbour's door.
+Gino | Buongiorno! Cercate qualcuno con le orecchie lunghe? | Good morning! Are you looking for someone with long ears?
+- | Il coniglio dorme sul divano del signor Gino, felice e pieno di carote. | The rabbit is sleeping on Mr Gino's sofa, happy and full of carrots.
+V | Il coniglio era a casa del vicino. | vero
+V | Il signor Gino ama le carote. | falso
+
+= compleanno | La torta di Leo | Leo's cake | 🎂 | la torta; il compleanno; lo zucchero; il sale; dimenticare
+- | Oggi è il compleanno di Nina. Leo è in cucina. | Today is Nina's birthday. Leo is in the kitchen.
+Leo | Voglio fare una torta per Nina. È una sorpresa! | I want to make a cake for Nina. It is a surprise!
+Rosa | Che bravo! Sai cucinare? | Well done! Can you cook?
+C | così difficile; così vecchio; così rosso
+Leo | No, ma non può essere _. | No, but it can't be so difficult.
+- | Leo prende il burro, le uova e una scatola bianca. | Leo takes the butter, the eggs and a white box.
+W | attento | careful
+Rosa | Stai [attento], Leo. [Leggi] bene il [nome] sulla [scatola]. | Be careful, Leo. Read the name on the box well.
+Leo | Certo, nonna. So quello che faccio. | Of course, Grandma. I know what I am doing.
+- | La sera arrivano tutti gli amici. Nina taglia la torta. | In the evening all the friends arrive. Nina cuts the cake.
+Nina | È bellissima! Grazie, Leo! | It is beautiful! Thank you, Leo!
+- | Nina mangia un pezzo. Poi beve un bicchiere d'acqua. Poi un altro. | Nina eats a piece. Then she drinks a glass of water. Then another.
+C | zucchero; formaggio; sapone
+Nina | Leo... hai messo il sale invece dello _? | Leo... did you put in salt instead of sugar?
+Leo | Oh no! Ho dimenticato di leggere la scatola! | Oh no! I forgot to read the box!
+Rosa | Per fortuna c'è il gelato in frigo. | Luckily there is ice cream in the fridge.
+V | La torta era troppo salata. | vero
+V | La nonna ha fatto la torta. | falso
+
+= treno | Il posto sbagliato | The wrong seat | 🚆 | il biglietto; il posto; il viaggio; la valigia; essere in ritardo
+- | Leo corre alla stazione. È in ritardo. | Leo runs to the station. He is late.
+Leo | Aspettate! Devo prendere quel treno! | Wait! I have to catch that train!
+- | Leo sale e cerca il suo posto. Una signora anziana è seduta lì. | Leo gets on and looks for his seat. An elderly lady is sitting there.
+W | sicura | sure
+Leo | [Scusi], signora. È [sicura]? Questo è il mio [posto], [numero] dodici. | Excuse me, madam. Are you sure? This is my seat, number twelve.
+Carla | Impossibile. Ho il biglietto! Guardi, numero dodici. | Impossible. I have the ticket! Look, number twelve.
+- | I due biglietti hanno lo stesso numero. Arriva il controllore. | The two tickets have the same number. The ticket inspector arrives.
+Dario | Buongiorno. Qual è il problema? | Good morning. What is the problem?
+C | questo posto; questo cane; questa pizza
+Carla | Questo ragazzo vuole _! | This boy wants this seat!
+Dario | Vediamo... Signora, il suo biglietto è per Napoli. Va bene. | Let's see... Madam, your ticket is for Naples. That is fine.
+Leo | E il mio? | And mine?
+Dario | Anche il suo è giusto. Ma è per domani! | Yours is right too. But it is for tomorrow!
+Leo | Domani? Allora oggi non sono in ritardo... sono in anticipo! | Tomorrow? So today I am not late... I am early!
+Carla | Si sieda sulla mia valigia, giovane. Il viaggio è lungo. | Sit on my suitcase, young man. The journey is long.
+V | Leo ha un biglietto per domani. | vero
+V | La signora va a Roma. | falso
+
+= lavoro | Il primo giorno di lavoro | The first day at work | 💼 | il direttore; il collega; la riunione; fare domanda; nervoso
+- | Nina comincia un nuovo lavoro. È molto nervosa. | Nina is starting a new job. She is very nervous.
+Nina | Buongiorno. È il mio primo giorno qui. | Good morning. It is my first day here.
+Dario | Benvenuta! Anch'io lavoro qui. Ti offro un caffè? | Welcome! I work here too. Can I get you a coffee?
+C | nervosa; rumorosa; costosa
+Nina | Sì, grazie. Sono così _! | Yes, thanks. I am so nervous!
+Dario | Perché? Qui sono tutti gentili. | Why? Everyone is kind here.
+W | severo | strict
+Nina | Dicono che il [direttore] è molto [severo] e che non [ride] [mai]. | They say that the manager is very strict and that he never laughs.
+Dario | Davvero? E chi lo dice? | Really? And who says so?
+Nina | Tutti! Dicono anche che canta male alle feste. | Everyone! They also say that he sings badly at parties.
+- | Dario ride così forte che quasi fa cadere il caffè. | Dario laughs so hard that he almost drops the coffee.
+Dario | Questo è vero. Andiamo, comincia la riunione. | That is true. Let's go, the meeting is starting.
+- | Nella sala ci sono dieci colleghi. Dario si siede al posto principale. | In the room there are ten colleagues. Dario sits in the main seat.
+C | il direttore; il cameriere; il medico
+Dario | Buongiorno a tutti. Per chi non mi conosce, io sono _. | Good morning, everyone. For those who don't know me, I am the manager.
+Nina | Oh no... | Oh no...
+V | Dario è il direttore. | vero
+V | Dario è arrabbiato con Nina. | falso
