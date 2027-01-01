@@ -1,0 +1,199 @@
+201|Vorrei parlare con *il direttore*.|I would like to speak with the manager.
+202|Stasera facciamo *un gioco da tavolo*.|Tonight we are playing a board game.
+203|Il posto è per *una donna incinta*.|The seat is for a pregnant woman.
+204|Nessuno *risponde al telefono*.|Nobody is answering the phone.
+205|Non devi *rispondere a tutti*.|You don't have to reply to all.
+206|Camminiamo *attraverso* il bosco.|We walk across the wood.
+207|Non vedo *la differenza*.|I don't see the difference.
+208|*Da un lato* è bello, ma costa troppo.|On the one hand it is nice, but it costs too much.
+209|Devo *farmi fare* una chiave nuova.|I have to have a new key made.
+210|Ho comprato una borsa *di pelle*.|I bought a leather bag.
+211|*Il giudice* ascolta il testimone.|The judge listens to the witness.
+212|A questo prezzo è *un affare*!|At this price it is a bargain!
+213|*Sembri* molto stanco.|You seem very tired.
+214|Tuo nonno *sembra giovane*.|Your grandfather looks young.
+215|*Il comune* ha chiuso la strada.|The town council has closed the road.
+216|È un errore molto *comune*.|It is a very common mistake.
+217|Quando *smette* di piovere, usciamo.|When it stops raining, we will go out.
+218|Voglio *smettere di* fumare.|I want to give up smoking.
+219|Chi è *responsabile* del progetto?|Who is responsible for the project?
+220|Coraggio, puoi *farcela*!|Come on, you can make it!
+221|Hanno trovato *una bomba* della guerra.|They found a bomb from the war.
+222|È stato *un periodo* felice.|It was a happy period.
+223|Oggi non ho *energia*.|Today I have no energy.
+224|È *un* buon *segno*.|It is a good sign.
+225|Non perdere *la speranza*!|Don't lose hope!
+226|Non voglio correre *il rischio*.|I don't want to take the risk.
+227|Dobbiamo *combattere* per i nostri diritti.|We have to fight for our rights.
+228|Vorrei *un biglietto di sola andata* per Napoli.|I would like a single ticket to Naples.
+229|È la lingua *ufficiale* del paese.|It is the official language of the country.
+230|La nostra squadra può *vincere*.|Our team can win.
+231|Lavora bene sotto *pressione*.|She works well under pressure.
+232|*Il maestro* legge una storia ai bambini.|The teacher reads a story to the children.
+233|Ho accettato *la* loro *offerta*.|I accepted their offer.
+234|Manca *una vite* alla sedia.|A screw is missing from the chair.
+235|Mi *hanno fatto uno scherzo*.|They played a trick on me.
+236|*Il testimone* ha visto tutto.|The witness saw everything.
+237|È difficile *ottenere* un visto.|It is difficult to obtain a visa.
+238|È stata *un'esperienza* bellissima.|It was a wonderful experience.
+239|La domenica mia nonna va a *messa*.|On Sundays my grandmother goes to church service.
+240|Quel film mi *fa piangere*.|That film makes me cry.
+241|Dobbiamo proteggere *il pianeta*.|We have to protect the planet.
+242|*Un biglietto di andata e ritorno*, per favore.|A return ticket, please.
+243|Lavoriamo a *un* nuovo *progetto*.|We are working on a new project.
+244|La pioggia ha causato molti *danni*.|The rain caused a lot of damage.
+245|Il giudice lo ha dichiarato *colpevole*.|The judge declared him guilty.
+246|Non credo nel *destino*.|I don't believe in fate.
+247|Devo *correre* in ufficio!|I have to rush to the office!
+248|*La fiducia* si guadagna con il tempo.|Trust is earned over time.
+249|Lo sport aumenta *la fiducia in se stessi*.|Sport increases self-confidence.
+250|Il sindaco ha fatto *un* lungo *discorso*.|The mayor made a long speech.
+251|Aspetta *il* mio *segnale*.|Wait for my signal.
+252|Pensa solo alla sua *carriera*.|She only thinks about her career.
+253|*Ho cominciato a* dipingere l'anno scorso.|I took up painting last year.
+254|Sono venuti tutti *tranne* Paolo.|Everyone came except Paolo.
+255|La crema *protegge* la pelle dal sole.|The cream protects the skin from the sun.
+256|Ho ancora *un dubbio*.|I still have a doubt.
+257|*I dati* sono sbagliati.|The data is wrong.
+258|Ascolto sempre la stessa *stazione radio*.|I always listen to the same radio station.
+259|Chiama questo numero in caso di *emergenza*.|Call this number in an emergency.
+260|La famiglia chiede *giustizia*.|The family is asking for justice.
+261|Ho mangiato *un terzo* della torta.|I ate a third of the cake.
+262|Hanno perso *la battaglia*.|They lost the battle.
+263|Parto presto per *evitare* il traffico.|I leave early to avoid the traffic.
+264|Mi piace *lo spirito* di questa squadra.|I like the spirit of this team.
+265|L'italiano è *la* mia *lingua madre*.|Italian is my mother tongue.
+266|Costa *al massimo* venti euro.|It costs at most twenty euros.
+267|Oggi faccio *il turno* di notte.|Today I am doing the night shift.
+268|La risposta è *ovvia*.|The answer is obvious.
+269|Abbiamo caricato i mobili sul *furgone*.|We loaded the furniture onto the van.
+270|Sono *una* bella *coppia*.|They are a lovely couple.
+271|Mio zio mi *fa ridere* sempre.|My uncle always makes me laugh.
+272|Sono stanco, *facciamo una pausa*.|I am tired, let's take a break.
+273|*La pausa* dura dieci minuti.|The break lasts ten minutes.
+274|È un errore *grave*.|It is a grave mistake.
+275|Mia nonna ha *una memoria* eccellente.|My grandmother has an excellent memory.
+276|So questa poesia *a memoria*.|I know this poem by heart.
+277|*Hai chiuso a chiave* la porta?|Did you lock the door?
+278|L'avvocato è già in *tribunale*.|The lawyer is already in court.
+279|*La ferita* non è profonda.|The wound is not deep.
+280|Per fortuna nessuno è *ferito*.|Luckily nobody is injured.
+281|Mio nonno era *un soldato semplice*.|My grandfather was a private soldier.
+282|Il cacciatore non vuole *sparare*.|The hunter does not want to shoot.
+283|*Il professore* di storia è simpatico.|The history teacher is nice.
+284|Ti presento *il* mio *fidanzato*.|Let me introduce my fiancé.
+285|È *illegale* parcheggiare qui.|It is illegal to park here.
+286|È *un compito* difficile.|It is a difficult task.
+287|*Il* mio *obiettivo* è parlare bene.|My goal is to speak well.
+288|Facciamo una *breve* pausa.|Let's take a short break.
+289|Come possiamo *risolvere* il problema?|How can we solve the problem?
+290|La sua famiglia era molto *povera*.|His family was very poor.
+291|Dobbiamo *affrontare* la realtà.|We have to face reality.
+292|Ti va di *ballare*?|Do you feel like dancing?
+293|Dammi *un bacio*!|Give me a kiss!
+294|Il bicchiere è sul *bordo* del tavolo.|The glass is on the edge of the table.
+295|Ho preso il tuo cappotto *per sbaglio*.|I took your coat by mistake.
+296|Non posso uscire, *sono al verde*.|I can't go out, I am broke.
+297|Ho un dolore al *fianco*.|I have a pain in my hip.
+298|Non posso *accettare* questo regalo.|I can't accept this present.
+299|Ha *uno stile di vita* sano.|He has a healthy lifestyle.
+300|Maria ha vinto *la corsa*.|Maria won the race.
+301|C'è sempre *una soluzione*.|There is always a solution.
+302|Ho firmato *il contratto* ieri.|I signed the contract yesterday.
+303|Ti *mando un messaggio* quando arrivo.|I will text you when I arrive.
+304|*La sveglia* suona alle sei.|The alarm clock rings at six.
+305|Stamattina *non ho sentito la sveglia*.|This morning I overslept.
+306|*Ultimamente* dormo poco.|Lately I sleep little.
+307|Qual è *lo scopo* della visita?|What is the purpose of the visit?
+308|C'è *una* lunga *fila* alla posta.|There is a long queue at the post office.
+309|Odio *fare la fila*.|I hate queueing.
+310|La medicina non ha fatto *effetto*.|The medicine had no effect.
+311|*Ricorda a* Luca di comprare il pane.|Remind Luca to buy bread.
+312|Ho comprato *un'azione* della banca.|I bought a share in the bank.
+313|*Il principe* vive in un castello.|The prince lives in a castle.
+314|*La fede* è importante per lei.|Faith is important to her.
+315|*La stampa* parla di questo caso.|The press is talking about this case.
+316|*L'assistente di volo* porta il caffè.|The flight attendant brings the coffee.
+317|Mi sento *debole* oggi.|I feel weak today.
+318|Vogliamo *creare* un nuovo sito.|We want to create a new website.
+319|È *una malattia* rara.|It is a rare disease.
+320|*Il sindaco* apre la nuova scuola.|The mayor opens the new school.
+321|Usciamo *nonostante* la pioggia.|We are going out despite the rain.
+322|È un giorno *particolare* per me.|It is a particular day for me.
+323|È difficile *mantenere* una casa grande.|It is hard to maintain a big house.
+324|Cerca di *mantenere la calma*.|Try to keep calm.
+325|Hanno rifiutato *la* mia *richiesta*.|They refused my request.
+326|L'entrata *principale* è a destra.|The main entrance is on the right.
+327|È *una faccenda* privata.|It is a private matter.
+328|Compro la frutta al *mercato*.|I buy fruit at the market.
+329|Se studi, puoi *riuscire*.|If you study, you can succeed.
+330|Non *riesco ad* aprire la bottiglia.|I can't manage to open the bottle.
+331|*La principessa* ha sposato un musicista.|The princess married a musician.
+332|È stata *una conversazione* interessante.|It was an interesting conversation.
+333|È stato *un pensiero* gentile.|It was a kind thought.
+334|Ha *una* buona *conoscenza* del francese.|She has a good knowledge of French.
+335|L'esame *finale* è a giugno.|The final exam is in June.
+336|Devo *sistemare* i libri.|I have to arrange the books.
+337|Che cosa *è successo*?|What happened?
+338|*L'indagine* continua.|The investigation continues.
+339|*Ho fatto cadere* il bicchiere.|I dropped the glass.
+340|Mi ha dato *uno sguardo* strano.|She gave me a strange look.
+341|È stata *una* grande *perdita*.|It was a great loss.
+342|Ci vuole molta *pratica*.|It takes a lot of practice.
+343|Ti devo *delle scuse*.|I owe you an apology.
+344|Mio figlio ha paura dei *fantasmi*.|My son is afraid of ghosts.
+345|Votare è *un dovere*.|Voting is a duty.
+346|Esprimi *un desiderio*!|Make a wish!
+347|Grazie, sei *un angelo*!|Thank you, you are an angel!
+348|Puoi *tradurre* questa frase?|Can you translate this sentence?
+349|L'inquinamento è *una minaccia* seria.|Pollution is a serious threat.
+350|*I media* parlano solo di calcio.|The media only talk about football.
+351|*La media* dei voti è alta.|The average of the marks is high.
+352|Mia figlia fa *la scuola media*.|My daughter goes to secondary school.
+353|Non mi interessa *la politica*.|I am not interested in politics.
+354|Mi piace *il suono* del mare.|I like the sound of the sea.
+355|Vive con *il* suo *compagno*.|She lives with her partner.
+356|*La società* cambia in fretta.|Society changes quickly.
+357|Devo *scendere* alla prossima fermata.|I have to get off at the next stop.
+358|Lavoro per *un'azienda* tedesca.|I work for a German company.
+359|Mio fratello va al *liceo*.|My brother goes to high school.
+360|È un uomo *di mezza età*.|He is a middle-aged man.
+361|*Faccio la doccia* ogni mattina.|I have a shower every morning.
+362|*La distanza* non è un problema.|Distance is not a problem.
+363|È tardi, devo *andarmene*.|It is late, I have to go away.
+364|*La sposa* porta un vestito bianco.|The bride is wearing a white dress.
+365|Per quale *partito* voti?|Which party do you vote for?
+366|Questa spiaggia è *un paradiso*.|This beach is heaven.
+367|Non riesce a controllare *la rabbia*.|He can't control his anger.
+368|*La fuga* dei ladri è durata poco.|The escape of the thieves did not last long.
+369|È *una vittoria* importante.|It is an important victory.
+370|Hai *talento* per la musica.|You have talent for music.
+371|Il cane è *spaventato*.|The dog is frightened.
+372|Dopo il ponte *giri a sinistra*.|After the bridge turn left.
+373|Vorrei aprire *un conto corrente*.|I would like to open a bank account.
+374|Qualcuno vuole *rubare* la macchina.|Someone wants to steal the car.
+375|*L'immagine* non è chiara.|The image is not clear.
+376|*L'allarme* è suonato di notte.|The alarm went off at night.
+377|Mio zio lavora in una base *militare*.|My uncle works at a military base.
+378|*Il padrone di casa* offre da bere.|The host is offering drinks.
+379|Andiamo nella stessa *direzione*.|We are going in the same direction.
+380|Mi fa male *il dito del piede*.|My toe hurts.
+381|Il film parla di *vendetta*.|The film is about revenge.
+382|Mi piace *cantare* sotto la doccia.|I like to sing in the shower.
+383|La tempesta può *distruggere* le case.|The storm can destroy the houses.
+384|È *una regola* semplice.|It is a simple rule.
+385|*Il funerale* è domani mattina.|The funeral is tomorrow morning.
+386|*Il ministro* risponde alle domande.|The minister answers the questions.
+387|*Il primo ministro* parla stasera.|The prime minister is speaking tonight.
+388|*Vada* sempre *dritto* fino alla piazza.|Go straight on until the square.
+389|Dobbiamo *discutere* il contratto.|We have to discuss the contract.
+390|Non devi *mentire* a tua madre.|You must not lie to your mother.
+391|Mia zia *gestisce* un albergo.|My aunt runs a hotel.
+392|*La violenza* non risolve niente.|Violence doesn't solve anything.
+393|Ho letto *un articolo* interessante.|I read an interesting article.
+394|I bambini *crescono* in fretta.|Children grow up quickly.
+395|Vuole *farsi crescere* la barba.|He wants to grow a beard.
+396|Il telefono non smette di *suonare*.|The phone won't stop ringing.
+397|La polizia cerca *il criminale*.|The police are looking for the criminal.
+398|Qual è *la* tua *opinione*?|What is your opinion?
+399|La banca paga *un interesse* basso.|The bank pays a low interest.
